@@ -1272,3 +1272,15 @@ footer a {
     color: #176b49;
     overflow-wrap: break-word;
 }
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.photo:has(.hero-image) {
+    padding: 0;
+    overflow: hidden;
+}
