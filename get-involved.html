@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="PwaniSafi: community waste and sanitation action in Mombasa.">
+    <title>Get involved | PwaniSafi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/features.js"></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="navwrap"><a class="brand" href="index.html">◉ Pwani<span>Safi</span></a><button id="menu"
+                aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+            <nav id="nav"><a href="index.html" data-sw="Mwanzo">Home</a><a href="about.html"
+                    data-sw="Kuhusu">About</a><a href="action.html" data-sw="Chukua hatua">Action Hub</a><a
+                    href="initiatives.html" data-sw="Miradi ya jamii">Local initiatives</a><a href="get-involved.html"
+                    aria-current="page" data-sw="Shiriki">Get involved</a></nav><button id="language"
+                aria-label="Switch language">SW</button>
+        </div>
+    </header>
+    <main id="main">
+
+    <!-- Page introduction -->
+    <section class="intro wrap">
+
+        <span class="eyebrow" data-sw="KUWA SEHEMU YA MABADILIKO">
+            BE PART OF THE CHANGE
+        </span>
+
+        <h1 data-sw="Pwani yetu. Wajibu wetu.">
+            Our coast. Our responsibility.
+        </h1>
+
+        <p data-sw="Mabadiliko makubwa huanza na hatua ndogo. Kila mtu ana nafasi katika kulinda mazingira yetu.">
+            Meaningful change begins with small actions.
+            Everyone has a role to play in protecting our environment.
+        </p>
+
+    </section>
+
+    <!-- Ways to participate -->
+    <section class="wrap section">
+
+        <span class="eyebrow" data-sw="CHUKUA HATUA">
+            MAKE A DIFFERENCE
+        </span>
+
+        <h2 data-sw="Njia tatu za kushiriki">
+            Three ways to get involved.
+        </h2>
+
+        <div class="action-grid">
+
+            <article class="action-card">
+
+                <div class="action-icon">🌱</div>
+
+                <h3 data-sw="Anza nyumbani">
+                    Start at home
+                </h3>
+
+                <p data-sw="Tenganisha taka, punguza matumizi ya plastiki na tumia tena vifaa inapowezekana.">
+                    Separate your waste, reduce plastic consumption
+                    and reuse materials whenever possible.
+                </p>
+
+                <a class="action-link" href="action.html#sort"
+                    data-sw="Jifunze zaidi">
+                    Learn with TakaSmart
+                </a>
+
+            </article>
+
+            <article class="action-card">
+
+                <div class="action-icon">🤝</div>
+
+                <h3 data-sw="Shiriki katika jamii">
+                    Join your community
+                </h3>
+
+                <p data-sw="Gundua miradi ya mazingira na nafasi za kushiriki katika shughuli za usafi.">
+                    Discover environmental initiatives and
+                    opportunities to participate in community cleanups.
+                </p>
+
+                <a class="action-link" href="initiatives.html"
+                    data-sw="Gundua miradi">
+                    Explore Taka Locator
+                </a>
+
+            </article>
+
+            <article class="action-card">
+
+                <div class="action-icon">📍</div>
+
+                <h3 data-sw="Tambua changamoto">
+                    Be observant
+                </h3>
+
+                <p data-sw="Tambua na andika changamoto za mazingira katika jamii yako kwa uwajibikaji.">
+                    Identify and responsibly document
+                    environmental challenges in your community.
+                </p>
+
+                <a class="action-link" href="action.html#report"
+                    data-sw="Andika taarifa">
+                    Explore Ripoti Taka
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Personal pledge -->
+    <section class="wrap section">
+
+        <span class="eyebrow" data-sw="AHADI YAKO">
+            YOUR COMMITMENT
+        </span>
+
+        <h2 data-sw="Hatua moja leo. Mustakabali bora kesho.">
+            One action today. A better tomorrow.
+        </h2>
+
+        <p data-sw="Chagua ahadi binafsi ya kulinda mazingira yetu.">
+            Choose a personal commitment to help protect
+            our environment.
+        </p>
+
+        <div class="panel">
+
+            <form id="pledgeForm">
+
+                <label for="pledge" data-sw="Ninajitolea">
+                    I commit to
+                </label>
+
+                <select id="pledge" name="pledge" required>
+
+                    <option value="" selected disabled
+                        data-sw="Chagua ahadi yako">
+                        Choose your commitment
+                    </option>
+
+                    <option value="Separate household waste"
+                        data-sw="Kutenganisha taka za nyumbani">
+                        Separate household waste
+                    </option>
+
+                    <option value="Join a community cleanup"
+                        data-sw="Kushiriki usafi wa jamii">
+                        Join a community cleanup
+                    </option>
+
+                    <option value="Teach a friend about recycling"
+                        data-sw="Kufundisha rafiki kuhusu uchakataji">
+                        Teach a friend about recycling
+                    </option>
+
+                    <option value="Reduce single-use plastics"
+                        data-sw="Kupunguza plastiki za matumizi ya mara moja">
+                        Reduce single-use plastics
+                    </option>
+
+                    <option value="Keep my neighbourhood clean"
+                        data-sw="Kuweka mtaa wangu safi">
+                        Keep my neighbourhood clean
+                    </option>
+
+                    <option value="Avoid dumping waste in waterways"
+                        data-sw="Kuepuka kutupa taka kwenye njia za maji">
+                        Avoid dumping waste in waterways
+                    </option>
+
+                </select>
+                <button class="btn" type="submit"
+                    data-sw="Hifadhi ahadi yangu">
+                    Save my pledge
+                </button>
+                <p id="pledgeStatus" role="status"></p>
+            </form>
+            <p class="notice"
+                data-sw="Ahadi yako huhifadhiwa kwenye kifaa hiki tu. Huu si usajili rasmi wa kujitolea.">
+                Your pledge is saved on this device only.
+                This is not an official volunteer registration.
+            </p>
+        </div>
+    </section>
+
+    <!-- Official resources -->
+    <section class="wrap section">
+        <h2 data-sw="Wasiliana na huduma rasmi">
+            Connect with official services
+        </h2>
+        <p data-sw="Kwa huduma rasmi za mazingira na taarifa zaidi, tembelea taasisi husika.">
+            For official environmental services and further
+            information, visit the relevant institutions.
+        </p>
+        <div class="purpose-grid">
+            <article class="purpose-card">
+                <h3>Mombasa County Government</h3>
+                <p data-sw="Huduma za kaunti na taarifa za umma.">
+                    County services and public information.
+                </p>
+                <a href="https://web.mombasa.go.ke/"
+                    target="_blank" rel="noopener noreferrer"
+                    data-sw="Tembelea tovuti rasmi">
+                    Visit official website
+                </a>
+            </article>
+            <article class="purpose-card">
+                <h3>NEMA Kenya</h3>
+                <p data-sw="Usimamizi na ulinzi wa mazingira nchini Kenya.">
+                    Environmental management and protection in Kenya.
+                </p>
+                <a href="https://www.nema.go.ke/"
+                    target="_blank" rel="noopener noreferrer"
+                    data-sw="Tembelea tovuti rasmi">
+                    Visit official website
+                </a>
+            </article>
+        </div>
+        <p class="transparency-note"
+            data-sw="PwaniSafi ni mradi huru wa wanafunzi na hauna ushirikiano rasmi na taasisi hizi.">
+            PwaniSafi is an independent student project
+            and is not formally affiliated with these institutions.
+        </p>
+    </section>
+</main>
+    <footer>
+        <div class="wrap"><strong>PwaniSafi</strong>
+            <p>Pwani Yetu. Wajibu Wetu.</p>
+            <p data-sw="Mradi huru wa wanafunzi Mariam na Fatma. Si huduma rasmi ya serikali.">Independent student
+                project by Mariam and Fatma. Not an official government service.</p><a href="privacy.html">Privacy /
+                Faragha</a> · <a href="https://sdgs.un.org/goals">UN SDGs</a>
+        </div>
+    </footer>
+</body>
+
+</html>
