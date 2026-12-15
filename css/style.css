@@ -1284,3 +1284,68 @@ footer a {
     padding: 0;
     overflow: hidden;
 }
+/* TakaSmart - From Waste to Worth */
+
+.reuse-card {
+    margin-top: 24px;
+    padding: 24px;
+    background: #f0f7f2;
+    border: 1px solid #dce8df;
+    border-radius: 16px;
+}
+
+.reuse-card h3 {
+    color: var(--ocean);
+    margin-bottom: 12px;
+}
+
+.reuse-card p {
+    line-height: 1.6;
+}
+
+.reuse-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.reuse-photos[hidden] {
+    display: none;
+}
+
+.reuse-photos figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.reuse-photos img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.reuse-photos figcaption {
+    text-align: center;
+    font-weight: bold;
+    color: var(--ocean);
+    padding: 10px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .reuse-card {
+        padding: 16px;
+    }
+
+    .reuse-photos {
+        gap: 10px;
+    }
+
+    .reuse-photos img {
+        height: 140px;
+    }
+}

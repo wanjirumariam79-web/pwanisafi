@@ -115,3 +115,64 @@ const wasteData = [
     'Tumia tena inapokuwa salama. Weka mbali na njia za maji na thibitisha njia za uchakataji.',
   ],
 ];
+  // TakaSmart - From Waste to Worth
+
+const reuseData = {
+  'Plastic bottle': [
+    'Turn clean plastic bottles into flower pots or seedling planters.',
+    'Tumia chupa safi za plastiki kutengeneza vyombo vya maua au miche.',
+    'plastic-before.jpg',
+    'plastic-after.jpg'
+  ],
+
+  'Food scraps': [
+    'Turn suitable food scraps into compost to enrich the soil.',
+    'Tengeneza mboji kutokana na mabaki ya chakula ili kurutubisha udongo.'
+  ],
+
+  'Cardboard': [
+    'Reuse cardboard for storage boxes or recycle it into new paper products.',
+    'Tumia kadibodi kutengeneza masanduku au ichakate kuwa bidhaa mpya za karatasi.',
+    'cardboard-before.jpg',
+    'paper-after.jpg'
+  ],
+
+  'Battery': [
+    'Not suitable for household upcycling. Take it to an authorised collector.',
+    'Haifai kwa matumizi mapya nyumbani. Peleka kwa mkusanyaji aliyeidhinishwa.'
+  ],
+
+  'Broken glass': [
+    'Not suitable for household crafts. Seek safe disposal guidance.',
+    'Haifai kwa kazi za mikono nyumbani. Tafuta mwongozo wa utupaji salama.'
+  ],
+
+  'Glass bottle': [
+    'Reuse intact glass bottles as decorative vases or storage containers.',
+    'Tumia tena chupa za kioo zisizovunjika kama vyombo vya maua au kuhifadhi vitu.',
+    'jar-before.jpg',
+    'jar-after.jpg'
+],
+
+  'Aluminium can': [
+    'Transform clean cans with smooth, safe edges into pencil holders.',
+    'Tumia makopo safi yasiyo na kingo kali kutengeneza vyombo vya penseli.',
+    'can-before.jpg',
+    'can-after.jpg'
+  ],
+
+  'Newspaper': [
+    'Reuse old newspapers for crafts, paper bags or packaging.',
+    'Tumia magazeti ya zamani kwa kazi za mikono, mifuko ya karatasi au kufungashia.'
+  ],
+
+  'Fruit peels': [
+    'Transform suitable fruit peels into nutrient-rich compost.',
+    'Tengeneza mboji yenye virutubisho kutokana na maganda ya matunda.'
+  ],
+
+  'Plastic bag': [
+    'Reuse existing bags where safe and legally permitted.',
+    'Tumia tena mifuko iliyopo inapokuwa salama na inaporuhusiwa kisheria.'
+  ]
+};

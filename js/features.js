@@ -195,7 +195,36 @@ function renderWaste() {
 
 function showWaste() {
     const w = wasteData[Number($('waste').value)];
+
+    if (!w) return;
+
+    // Display waste sorting guidance.
     $('sortResult').textContent = tr(w[2], w[3]);
+
+    // Display creative reuse ideas.
+    const idea = reuseData[w[0]];
+
+    $('reusePhotos').hidden = true;
+
+    if (idea) {
+        $('reuseResult').textContent = tr(idea[0], idea[1]);
+
+        // Display photographs when available.
+        if (idea[2] && idea[3]) {
+            $('beforePhoto').src = 'assets/images/' + idea[2];
+            $('afterPhoto').src = 'assets/images/' + idea[3];
+
+            $('beforePhoto').alt = tr(w[0], w[1]);
+            $('afterPhoto').alt = tr(idea[0], idea[1]);
+
+            $('reusePhotos').hidden = false;
+        }
+    } else {
+        $('reuseResult').textContent = tr(
+            'No reuse idea available yet.',
+            'Hakuna wazo la matumizi mapya kwa sasa.'
+        );
+    }
 }
 
 if ($('waste')) $('waste').addEventListener('change', showWaste);
