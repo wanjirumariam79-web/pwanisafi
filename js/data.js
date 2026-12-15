@@ -1,10 +1,12 @@
 // Research leads only: verify contacts, locations and accepted materials before publication.
 const initiatives = [
  {
+  
   name: 'BAUS Taka Enterprise',
   type: 'Mixed',
-  en: 'Waste collection, plastic recycling and marine conservation in Mombasa.',
-  sw: 'Ukusanyaji wa taka, uchakataji wa plastiki na uhifadhi wa mazingira ya bahari Mombasa.',
+  materials: ['Mixed', 'Plastic', 'Medical'],
+  en: 'Waste collection, plastic recycling, medical waste management and marine conservation in Mombasa.',
+  sw: 'Ukusanyaji wa taka, uchakataji wa plastiki, usimamizi wa taka za kitabibu na uhifadhi wa mazingira ya bahari Mombasa.',
   location: 'Mombasa, Kenya',
   phone: '+254 745 001 001',
   email: 'support@baustaka.co.ke',
@@ -41,7 +43,7 @@ const initiatives = [
   website: 'https://www.facebook.com/BigshipCBO/',
 },
 {name: 'pwani youth pep',
-  type: 'plastic',
+  type: 'Plastic',
   en: 'Plastic recycling and environmental awareness.',
   sw: 'Uchakataji wa plastiki na uhamasishaji wa mazingira.',
   location: 'Mombasa, Kenya',

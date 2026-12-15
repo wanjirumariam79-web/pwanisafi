@@ -238,12 +238,13 @@ function renderDirectory() {
     root.replaceChildren();
 
     initiatives
-        .filter(
-            (x) =>
-                (type === 'All' || x.type === type) &&
-                (x.name + ' ' + x.en + ' ' + x.sw).toLowerCase().includes(q),
-        )
-        .forEach((x) => {
+    .filter(
+        (x) =>
+            (type === 'All' || x.type === type ||
+            (x.materials && x.materials.includes(type))) &&
+            (x.name + ' ' + x.en + ' ' + x.sw).toLowerCase().includes(q),
+    )
+    .forEach((x) => {
             const c = node('article', '', 'card');
             c.append(
                 node('h3', x.name),
