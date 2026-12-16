@@ -42,7 +42,7 @@ const initiatives = [
   email: 'info@bigship.org',
   website: 'https://www.facebook.com/BigshipCBO/',
 },
-{name: 'pwani youth pep',
+{name: 'pwani youth network',
   type: 'Plastic',
   en: 'Plastic recycling and environmental awareness.',
   sw: 'Uchakataji wa plastiki na uhamasishaji wa mazingira.',
